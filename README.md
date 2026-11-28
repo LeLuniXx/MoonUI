@@ -13,6 +13,7 @@ Eine moderne, anpassbare Windows-Desktop-Overlay-Anwendung im **Dynamic-Island-S
 - **Google-Kalender API Integration:** Direkte Termineinsicht und Live-Updates auf dem Desktop.
 - **Integrierte Schnellsuche & Clipboard:** Schnelles Auffinden von Dateien und Verwalten der Zwischenablage.
 - **Dynamic-Bar & Live-Widgets:** Flüssige UI-Zustandswechsel und interaktive Widgets.
+- **Kommt bald:** Lokal KI LLM Support für die Suchleiste.
 
 ---
 
