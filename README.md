@@ -23,7 +23,7 @@ Eine moderne, anpassbare Windows-Desktop-Overlay-Anwendung im **Dynamic-Island-S
 Die zentrale Steuerungsleiste passt sich dynamisch an laufende Prozesse und Timer an.
 
 <p align="center">
-  <video width="558" height="106" src="https://github.com/user-attachments/assets/8c015530-e75a-4ae6-b622-1a301480a328" controls autoplay loop muted playsinline></video>
+  <img src="assets/dynamic-bar.gif" alt="Dynamic-Bar Live Widgets" width="558" />
 </p>
 
 ---
@@ -33,9 +33,9 @@ Die zentrale Steuerungsleiste passt sich dynamisch an laufende Prozesse und Time
 Ermöglicht das blitzschnelle Durchsuchen des Systems und das Zwischenspeichern von Inhalten.
 
 <p align="center">
-  <video width="640" height="94" src="https://github.com/user-attachments/assets/546830c9-f235-4554-bb72-74c831215481" controls autoplay loop muted playsinline></video>
+  <img src="assets/search-bar.gif" alt="Schnellsuche Bar" width="640" />
   <br>
-  <img width="639" height="284" alt="Clipboard Funktion Ansicht" src="https://github.com/user-attachments/assets/456781e8-13b2-4957-bd7d-0e6fc97e2d02" />
+  <img src="https://github.com/user-attachments/assets/456781e8-13b2-4957-bd7d-0e6fc97e2d02" alt="Clipboard Funktion Ansicht" width="639" />
 </p>
 
 ---
