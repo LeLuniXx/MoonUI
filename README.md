@@ -54,7 +54,7 @@ Behalte deine Termine und produktiven Phasen direkt im Blick.
 
 - **Framework:** .NET 10 (WPF)
 - **IDE:** JetBrains Rider
-- **APIs:** Google Calendar API
+- **APIs:** Google Calendar API, (Später) Gemini-API
 - **Design:** Maßgeschneiderte WPF-UI mit Transparenz- und Blur-Effekten
 
 ---
