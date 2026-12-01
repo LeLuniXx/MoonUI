@@ -1,0 +1,11 @@
+﻿# Build & .NET
+bin/
+obj/
+*.user
+
+# JetBrains Rider
+.idea/
+
+# Secrets & lokale Zugangsdaten
+token.json
+credentials.json
