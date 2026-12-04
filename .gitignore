@@ -1,11 +1,14 @@
-﻿# Build & .NET
-bin/
-obj/
-*.user
-
-# JetBrains Rider
+﻿# .NET Build- und IDE-Artefakte
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
 .idea/
+*.user
+*.suo
+*.cache
 
-# Secrets & lokale Zugangsdaten
-token.json
+# Sensible OAuth- & Token-Dateien (NIEMALS committen!)
 credentials.json
+token.json
+**/credentials.json
+**/token.json
